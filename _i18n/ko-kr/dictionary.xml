@@ -1685,7 +1685,6 @@
   <block id="608a46677d36b132542feed4a0445c56" category="sidebar">숙련된 사용자를 위한 Ansible 패키지를 사용하여 AFF 및 FAS 펌웨어 업데이트</block>
   <block id="6b0c5ff3fb3e79b447864ea93e74e781" category="doc">가상 머신에 대한 사용 중단 공지</block>
   <block id="84de9715d135be833103283dc9df0296" category="section-title">2026년 9월 14일</block>
-  <block id="947172fbf1812b374d2eb98557cca1c0" category="paragraph">Virtual Machine 기능은 2026년 10월에 Digital Advisor에서 더 이상 사용되지 않을 예정입니다.</block>
   <block id="e90e4fbb2da212df4de8cd0dedc1291b" category="doc">가치 분석 대시보드 콘텐츠 업데이트</block>
   <block id="02f407c4fd4eafd0dfba7d3e2f1c9a87" category="paragraph">Value Insights 대시보드 관련 문서 업데이트가 게시되었습니다.</block>
   <block id="c641b822e0ee57a43b3bdf613042b7de" category="inline-link-macro">Digital Advisor에서 Value Insights Dashboard를 사용하는 방법</block>
@@ -1705,4 +1704,5 @@
   <block id="e44972e0feb4e8ce723a5b8e319c7632" category="list-text"><block ref="245307cfb046e79d0ebccdf0bb3e7396" category="inline-link-macro-rx"></block> 및 <block ref="335afa7963b775a01549fa6757d9b16e" category="inline-link-macro-rx"></block>를 설치합니다.</block>
   <block id="39cfe90c31baec382584c29b304120ee" category="paragraph">*ansible-playbook* 명령에 대한 자세한 내용은 <block ref="3d297fe59aeab4f52033a16e4cb1092d" category="inline-link-macro-rx"></block>을(를) 참조하고, Ansible 플레이북을 체크 모드(드라이 런)로 실행하려면 <block ref="65608cec1d866267bc1786752d36cf72" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
   <block id="d285978e658e21733e1a83f07dcbabbb" category="paragraph">*ansible-playbook* 명령에 대한 자세한 내용은 <block ref="3d297fe59aeab4f52033a16e4cb1092d" category="inline-link-macro-rx"></block>을(를) 참조하고, Ansible Playbook을 체크 모드(드라이 런)로 실행하려면 <block ref="65608cec1d866267bc1786752d36cf72" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="a9774b702d96b0f62f2adc957df15d01" category="paragraph">가상 머신 기능은 2027년 1월에 Digital Advisor에서 더 이상 지원되지 않을 예정입니다.</block>
 </blocks>
